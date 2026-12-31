@@ -1,56 +1,280 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>trident</title>
-<meta name="theme-color" content="#1f1f1f">
-<meta property="og:title" content="+-+-+-+">
-<meta property="og:description" content="coming soon">
-<style>
-  html, body { height: 100%; margin: 0; }
-  body {
-    background: rgb(31, 31, 31);
-    color: #fff;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 1.5rem;
-  }
-  h1 {
-    margin: 0;
-    font-size: clamp(3rem, 14vw, 7rem);
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    display: flex;
-  }
-  h1 span {
-    display: inline-block;
-    animation: wave 3s ease-in-out infinite;
-  }
-  h1 span:nth-child(1) { animation-delay: 0s; }
-  h1 span:nth-child(2) { animation-delay: 0.2s; }
-  h1 span:nth-child(3) { animation-delay: 0.4s; }
-  h1 span:nth-child(4) { animation-delay: 0.6s; }
-  h1 span:nth-child(5) { animation-delay: 0.8s; }
-  h1 span:nth-child(6) { animation-delay: 1s; }
-  h1 span:nth-child(7) { animation-delay: 1.2s; }
-  @keyframes wave {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-14px); }
-  }
-  a {
-    color: #bbb;
-    font-size: 1.25rem;
-    text-decoration: none;
-  }
-  a:hover, a:focus-visible { color: #fff; text-decoration: underline; }
-</style>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>This Website Has Been Seized</title>
+    <link rel="icon" href="./This Website Has Been Seized_files/FBI_SEAL.png" type="image/png">
+    <style>
+        :root {
+            --bg-base: #0f172a;
+            --text-main: #f8fafc;
+            --text-body: #cbd5e1;
+            --text-muted: #94a3b8;
+            --surface-glass: rgba(15, 23, 42, 0.25);
+            --surface-card: rgba(255, 255, 255, 0.03);
+            --border-subtle: rgba(255, 255, 255, 0.1);
+            --btn-primary-bg: #e2e8f0;
+            --btn-primary-text: #0f172a;
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        body {
+            min-height: 100svh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: var(--text-main);
+            background-color: var(--bg-base);
+            overflow-x: hidden;
+        }
+
+        .bg-media {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .bg-media video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .bg-scrim {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            background: linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.82));
+        }
+
+        .glass-container {
+            background: var(--surface-glass);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border-subtle);
+            border-radius: 24px;
+            padding: 24px 20px;
+            width: 100%;
+            max-width: 850px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+            animation: fadeIn 0.6s ease-out both;
+        }
+
+        .logo-group {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .side-logo {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.5));
+        }
+
+        h1 {
+            font-size: 1.15rem;
+            margin-bottom: 12px;
+            color: var(--text-main);
+            font-weight: 900;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        p {
+            color: var(--text-body);
+            font-size: 0.82rem;
+            line-height: 1.55;
+            margin-bottom: 18px;
+            max-width: 700px;
+        }
+
+        .agency-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+            margin-bottom: 22px;
+            width: 100%;
+        }
+
+        .agency-item {
+            background: var(--surface-card);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 12px 14px;
+            font-weight: 600;
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.35;
+            transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+        }
+
+        .agency-item:hover,
+        .agency-item:focus-visible {
+            background: rgba(255, 255, 255, 0.07);
+            color: var(--text-main);
+            transform: translateY(-2px);
+        }
+
+        .btn-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            width: 100%;
+        }
+
+        .btn {
+            min-height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.75rem;
+            transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 10px 20px;
+        }
+
+        .btn-primary {
+            background: var(--btn-primary-bg);
+            color: var(--btn-primary-text);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-main);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn:hover,
+        .btn:focus-visible {
+            filter: brightness(1.08);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (min-width: 600px) {
+            .agency-container {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 768px) {
+            .glass-container {
+                padding: 35px;
+            }
+
+            .side-logo {
+                width: 65px;
+                height: 65px;
+            }
+
+            .btn-wrapper {
+                flex-direction: row;
+            }
+
+            .btn {
+                flex: 1;
+            }
+
+            h1 {
+                font-size: 1.4rem;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .glass-container {
+                animation: none;
+            }
+
+            .agency-item,
+            .btn {
+                transition: none;
+            }
+
+            .bg-media video {
+                display: none;
+            }
+        }
+    </style>
 </head>
 <body>
-  <h1 aria-label="trident"><span>t</span><span>r</span><span>i</span><span>d</span><span>e</span><span>n</span><span>t</span></h1>
-  <a href="https://google.com/">z z z</a>
-</body>
-</html>
+    <div class="bg-media" aria-hidden="true">
+        <video autoplay="" loop="" muted="" playsinline="" preload="metadata">
+            <source src="background_wbmp.webm" type="video/webm">
+        </video>
+    </div>
+    <div class="bg-scrim" aria-hidden="true"></div>
+
+    <main class="glass-container">
+        <div class="logo-group">
+            <img src="./This Website Has Been Seized_files/FBI_SEAL.png" alt="FBI Seal" width="65" height="65" decoding="async" class="side-logo">
+            <img src="./This Website Has Been Seized_files/DOJ_SEAL.png" alt="DOJ Seal" width="65" height="65" decoding="async" class="side-logo">
+            <img src="./This Website Has Been Seized_files/SCSF_Logo.png" alt="SCSF Logo" width="65" height="65" decoding="async" class="side-logo">
+        </div>
+
+        <h1 id="title">THIS WEBSITE HAS BEEN SEIZED</h1>
+
+        <p id="description">
+            This domain has been seized by the Federal Bureau of Investigation in accordance with a seizure warrant issued by the United States District Court for the District of Columbia pursuant to 18 U.S.C § 981 and 982 as part of a joint law enforcement operation and action by:
+        </p>
+
+        <div class="agency-container">
+            <a href="https://www.fbi.gov/contact-us/field-offices/honolulu" target="_blank" rel="noopener noreferrer" class="agency-item">
+                Federal Bureau of Investigation (FBI) Honolulu Field Office
+            </a>
+            <a href="https://www.justice.gov/usao-dc/scam-center-strike-force" target="_blank" rel="noopener noreferrer" class="agency-item">
+                The United States Attorney’s Office for The District of Columbia, Scam Center Strike Force
+            </a>
+        </div>
+
+        <div class="btn-wrapper">
+            <a href="https://www.ic3.gov/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                File IC3 Report
+            </a>
+            <a href="https://www.fbi.gov/how-we-can-help-you/victim-services/national-crimes-and-victim-resources/cryptocurrency-investment-fraud" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                Crypto Fraud Info
+            </a>
+        </div>
+    </main>
+
+</body></html>
